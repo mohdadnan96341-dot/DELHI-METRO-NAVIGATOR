@@ -1,0 +1,2 @@
+# Keep clean static URLs; no SPA catch-all is needed for this multi-page static PWA.
+/privacy /privacy.html 200

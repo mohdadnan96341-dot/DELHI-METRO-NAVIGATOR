@@ -1,0 +1,13 @@
+
+> delhi-metro-navigator@0.14.0 audit:routes
+> node scripts/exhaustive-route-audit.js
+
+{
+  "stations": 275,
+  "lineSequences": 15,
+  "stationPairs": 75625,
+  "unreachablePairs": 0,
+  "nonAdjacentRailSegments": 0,
+  "directionErrors": 0,
+  "routePartErrors": 0
+}

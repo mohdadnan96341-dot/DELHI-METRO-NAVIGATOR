@@ -1,0 +1,22 @@
+{
+  "release": "0.6.0",
+  "date": "2026-12-14",
+  "csp": "present",
+  "inlineEventHandlers": "none-added",
+  "inlineStyleAttributes": "none-added",
+  "userInputRawHtmlInsertion": false,
+  "htmlEscaping": "applied-to-station-line-and-route-data",
+  "localStorage": {
+    "remoteSync": false,
+    "favouritesMax": 30,
+    "recentJourneysMax": 8,
+    "malformedJsonHandling": "fallback"
+  },
+  "routeUrl": {
+    "stationResolution": "known-station-only",
+    "invalidPreferenceFallback": "fewest-transfers"
+  },
+  "externalLinks": "noopener",
+  "thirdPartyRuntimeDependencies": 0,
+  "physicalDeviceAudit": "not-performed"
+}

@@ -1,0 +1,5 @@
+Delhi Metro Navigator — Build 20
+Version: 0.20.0
+Features: shareable route deep links, browser share sheet / clipboard fallback, print route, stale URL cleanup.
+Validation: 51 automated tests; exhaustive route audit 75,625 ordered pairs; source and coverage audits included.
+Known gaps: full official station reconciliation, full DMRC total fare, live train status, verified platform/duration feeds, ad account/consent activation.

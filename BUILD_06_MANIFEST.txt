@@ -1,0 +1,6 @@
+Delhi Metro Navigator Build 06
+Version: 0.6.0
+Date: 2026-12-14
+Base: Build 05 v0.5.0
+Major additions: route preference, searchable station directory, local favourites, recent trips, shareable route URL, defensive local persistence, updated offline cache.
+Validation: 46/46 tests passed; 75,625 ordered route pairs audited; 0 route graph errors; 11/11 HTTP smoke assets passed.

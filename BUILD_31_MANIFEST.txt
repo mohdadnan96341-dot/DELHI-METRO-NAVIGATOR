@@ -1,0 +1,20 @@
+Delhi Metro Navigator — Build 31 / 1.11.0
+Part 2: Route & Fare Engine
+
+Main changes:
+- Route options: fewest interchanges and fewest stations
+- Binary min-heap route search
+- Explicit interchange/walkway handling
+- Official NMRC/HMRTC fare logic
+- No fabricated DMRC fare without verified route distance
+- Mixed-operator fare separation warning
+
+Validation:
+- 119 regression tests passed
+- 75,076 exhaustive origin/destination pairs passed
+- 75,076 route-option pairs passed
+- 7/7 fare safety checks passed
+- 8/8 security checks passed
+- 16/16 mobile HTTP smoke checks passed
+
+See BUILD_31_FINAL_AUDIT.md and docs/PART_2_ROUTE_AND_FARE_GUIDE.md.

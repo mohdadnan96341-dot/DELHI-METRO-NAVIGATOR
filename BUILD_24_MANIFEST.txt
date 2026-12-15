@@ -1,0 +1,6 @@
+Delhi Metro Navigator — Build 24 / 1.9.0
+Base: Build 23 / 1.8.0
+Primary objective: Android mobile installability and offline runtime hardening.
+Main additions: manifest metadata, mobile safe-area CSS, offline cache expansion, install UX, mobile HTTP smoke test, Hindi install guide.
+Audit: 89 tests pass; 75,625 route pairs; 8/8 security; 16/16 mobile HTTP smoke.
+Known open items: HTTPS deployment ownership; APK/AAB and Play Store release; full DMRC station reconciliation; live train feed and verified duration.

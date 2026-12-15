@@ -1,0 +1,5 @@
+Delhi Metro Navigator Build 08
+Version: 0.8.0
+Base: Build 07 (v0.7.0)
+Main additions: required waypoint routing; URL sharing and recent-trip persistence for via station; stage-specific route errors; release audit script.
+Validation: 56 automated tests; 75,625 ordered station-pair route audit; operator-wise coverage audit.

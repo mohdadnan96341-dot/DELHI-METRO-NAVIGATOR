@@ -1,0 +1,5 @@
+DELHI METRO NAVIGATOR BUILD 02
+Version 0.2.0
+12 DMRC corridor/branch sequences included.
+See docs/DATA_AUDIT_BUILD_02.md for official sources and known gaps.
+Not a certified complete operational dataset.

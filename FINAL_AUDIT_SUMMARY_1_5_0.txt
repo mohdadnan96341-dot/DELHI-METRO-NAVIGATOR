@@ -1,0 +1,32 @@
+DELHI METRO NAVIGATOR — FINAL 1.5.0
+
+ADVERTISING
+- Visible advertising preferences included.
+- User can enable/disable advertising and separately grant/revoke consent.
+- AdSense integration is fail-closed: disabled + testMode by default.
+- No ad request is made until owner supplies valid publisher ID and slot IDs, switches production configuration on, and user opts in.
+- Privacy policy updated; analytics are not integrated.
+
+VALIDATION
+- npm run check: PASS
+- Regression tests: 64 PASS / 0 FAIL
+- Exhaustive ordered route pairs: 75,625
+- Unreachable pairs: 0
+- Non-adjacent rail segments: 0
+- Direction errors: 0
+- Route-part errors: 0
+- Local HTTP smoke: 15/15 resources HTTP 200
+- ZIP integrity: checked after packaging
+
+DATA COVERAGE
+- 275 unique local canonical station names
+- 15 line sequences / 305 station occurrences / 97 aliases
+- DMRC 13 sequences / 273 occurrences / 244 unique local names
+- NMRC 21 stations; HMRTC 11 stations
+- Official reconciliation status remains PARTIAL_RECONCILIATION_REQUIRED.
+- No claim of complete DMRC station-by-station reconciliation or live train data.
+
+PUBLICATION BOUNDARIES
+- Source package is ready for hosting handoff.
+- Public deployment and Play Store submission are not performed by this package build.
+- Monetization remains inactive until owner configures approved AdSense credentials and completes consent/policy review.

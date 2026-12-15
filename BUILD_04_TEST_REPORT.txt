@@ -1,0 +1,212 @@
+
+> delhi-metro-navigator@0.4.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: Build 04 includes DMRC, NMRC and HMRTC operator networks
+ok 1 - Build 04 includes DMRC, NMRC and HMRTC operator networks
+  ---
+  duration_ms: 1.723394
+  type: 'test'
+  ...
+# Subtest: Aqua Line has the 21 NMRC-listed stations in order
+ok 2 - Aqua Line has the 21 NMRC-listed stations in order
+  ---
+  duration_ms: 0.976648
+  type: 'test'
+  ...
+# Subtest: Rapid Metro has 11 HMRTC-listed stations and connects at Sikanderpur
+ok 3 - Rapid Metro has 11 HMRTC-listed stations and connects at Sikanderpur
+  ---
+  duration_ms: 0.205748
+  type: 'test'
+  ...
+# Subtest: Aqua and Rapid operators are kept separate from DMRC
+ok 4 - Aqua and Rapid operators are kept separate from DMRC
+  ---
+  duration_ms: 0.129853
+  type: 'test'
+  ...
+# Subtest: station list is unique and each line sequence has unique stations
+ok 5 - station list is unique and each line sequence has unique stations
+  ---
+  duration_ms: 0.190615
+  type: 'test'
+  ...
+# Subtest: all canonical station names resolve and Hindi aliases resolve Aqua and Rapid
+ok 6 - all canonical station names resolve and Hindi aliases resolve Aqua and Rapid
+  ---
+  duration_ms: 0.161952
+  type: 'test'
+  ...
+# Subtest: Aqua Sector 51 to Blue Sector 52 uses explicit walking transfer
+ok 7 - Aqua Sector 51 to Blue Sector 52 uses explicit walking transfer
+  ---
+  duration_ms: 1.432476
+  type: 'test'
+  ...
+# Subtest: Aqua to Botanical Garden includes Aqua rail segment, walkway and Blue segment
+ok 8 - Aqua to Botanical Garden includes Aqua rail segment, walkway and Blue segment
+  ---
+  duration_ms: 0.70088
+  type: 'test'
+  ...
+# Subtest: reverse Blue to Aqua journey uses the same walkway in reverse
+ok 9 - reverse Blue to Aqua journey uses the same walkway in reverse
+  ---
+  duration_ms: 2.282154
+  type: 'test'
+  ...
+# Subtest: Rapid Metro to Yellow Line changes at Sikanderpur
+ok 10 - Rapid Metro to Yellow Line changes at Sikanderpur
+  ---
+  duration_ms: 0.518686
+  type: 'test'
+  ...
+# Subtest: Yellow Line to Rapid Metro reverse route changes at Sikanderpur
+ok 11 - Yellow Line to Rapid Metro reverse route changes at Sikanderpur
+  ---
+  duration_ms: 0.649765
+  type: 'test'
+  ...
+# Subtest: DMRC Red Line terminal route and direction remain correct
+ok 12 - DMRC Red Line terminal route and direction remain correct
+  ---
+  duration_ms: 0.245371
+  type: 'test'
+  ...
+# Subtest: Yellow Line reverse direction remains correct
+ok 13 - Yellow Line reverse direction remains correct
+  ---
+  duration_ms: 0.180547
+  type: 'test'
+  ...
+# Subtest: Blue Vaishali branch route remains connected
+ok 14 - Blue Vaishali branch route remains connected
+  ---
+  duration_ms: 0.527006
+  type: 'test'
+  ...
+# Subtest: Yellow to Botanical Garden chooses a valid one-interchange route
+ok 15 - Yellow to Botanical Garden chooses a valid one-interchange route
+  ---
+  duration_ms: 1.415875
+  type: 'test'
+  ...
+# Subtest: Red and Violet route crosses Kashmere Gate
+ok 16 - Red and Violet route crosses Kashmere Gate
+  ---
+  duration_ms: 0.936832
+  type: 'test'
+  ...
+# Subtest: Airport Express joins Blue at Dwarka Sector 21
+ok 17 - Airport Express joins Blue at Dwarka Sector 21
+  ---
+  duration_ms: 0.49921
+  type: 'test'
+  ...
+# Subtest: Pink Phase-IV extension path remains continuous
+ok 18 - Pink Phase-IV extension path remains continuous
+  ---
+  duration_ms: 0.104425
+  type: 'test'
+  ...
+# Subtest: NMRC Aqua weekday fare bands are applied to pure Aqua trips
+ok 19 - NMRC Aqua weekday fare bands are applied to pure Aqua trips
+  ---
+  duration_ms: 0.352248
+  type: 'test'
+  ...
+# Subtest: NMRC Aqua Sunday and national holiday fares use official bands
+ok 20 - NMRC Aqua Sunday and national holiday fares use official bands
+  ---
+  duration_ms: 0.16017
+  type: 'test'
+  ...
+# Subtest: mixed Aqua and DMRC route shows only partial Aqua fare, never a false total
+ok 21 - mixed Aqua and DMRC route shows only partial Aqua fare, never a false total
+  ---
+  duration_ms: 1.209491
+  type: 'test'
+  ...
+# Subtest: DMRC and Rapid-only routes do not invent fares
+ok 22 - DMRC and Rapid-only routes do not invent fares
+  ---
+  duration_ms: 0.871092
+  type: 'test'
+  ...
+# Subtest: route legs expose line colour, operator, ordered stations and direction
+ok 23 - route legs expose line colour, operator, ordered stations and direction
+  ---
+  duration_ms: 0.146269
+  type: 'test'
+  ...
+# Subtest: corridor lengths are not used as route-specific distance or time
+ok 24 - corridor lengths are not used as route-specific distance or time
+  ---
+  duration_ms: 0.106248
+  type: 'test'
+  ...
+# Subtest: interchange list includes Aqua walkway and Sikanderpur interchange
+ok 25 - interchange list includes Aqua walkway and Sikanderpur interchange
+  ---
+  duration_ms: 1.377553
+  type: 'test'
+  ...
+# Subtest: all stations in the integrated graph are connected
+ok 26 - all stations in the integrated graph are connected
+  ---
+  duration_ms: 0.426202
+  type: 'test'
+  ...
+# Subtest: dataset explicitly records remaining fare, distance and live-data gaps
+ok 27 - dataset explicitly records remaining fare, distance and live-data gaps
+  ---
+  duration_ms: 0.336789
+  type: 'test'
+  ...
+# Subtest: CSP regression: app has no inline style attributes
+ok 28 - CSP regression: app has no inline style attributes
+  ---
+  duration_ms: 17.774356
+  type: 'test'
+  ...
+# Subtest: service worker cache is versioned for Build 04 and precaches all data files
+ok 29 - service worker cache is versioned for Build 04 and precaches all data files
+  ---
+  duration_ms: 2.254852
+  type: 'test'
+  ...
+# Subtest: fare selector and official operator links exist in the UI
+ok 30 - fare selector and official operator links exist in the UI
+  ---
+  duration_ms: 1.066543
+  type: 'test'
+  ...
+# Subtest: all line IDs have static CSS color classes
+ok 31 - all line IDs have static CSS color classes
+  ---
+  duration_ms: 1.2978
+  type: 'test'
+  ...
+# Subtest: all Hindi/alternate aliases point to an existing canonical station
+ok 32 - all Hindi/alternate aliases point to an existing canonical station
+  ---
+  duration_ms: 0.265799
+  type: 'test'
+  ...
+# Subtest: network data identifies all three operators and retains explicit coverage discrepancy
+ok 33 - network data identifies all three operators and retains explicit coverage discrepancy
+  ---
+  duration_ms: 3.705982
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 141.862999

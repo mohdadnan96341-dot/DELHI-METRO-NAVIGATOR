@@ -1,0 +1,28 @@
+DELHI METRO NAVIGATOR — BUILD 04
+Version: 0.4.0
+Release date: 2026-12-13
+
+Contents:
+- DMRC operational corridor/branch sequences retained from Build 03
+- NMRC Aqua Line: 21 stations, official 29.707 km corridor length
+- HMRTC Rapid Metro Gurugram: 11 stations, approx. 11.6 km network length
+- 15 line/corridor sequences
+- 305 line-station occurrences
+- 275 unique canonical station names
+- 97 Hindi/alternate station aliases
+- 27 calculated/explicit interchange entries
+- Explicit Noida Sector 51 Aqua ↔ Noida Sector 52 Blue pedestrian connector
+- Sikanderpur Rapid Metro ↔ DMRC Yellow Line same-station interchange
+- NMRC official station-count single-journey fare table with weekday/holiday bands
+- Mixed-operator fare is partial when complete tariff data is unavailable
+- Route directions, line colours, operator names, and station-by-station route steps
+- Offline PWA shell and static data precache
+- Exhaustive all-pairs route audit script
+
+Known limitations:
+- DMRC current aggregate says 303 stations; local 275 canonical-name dataset not yet reconciled by same counting convention.
+- Exact route-specific distance/time not bundled.
+- DMRC and Rapid Metro fares not calculated locally.
+- Live timetable, disruption, GPS, platform/gate, accessibility not implemented.
+- Schematic map only; not geographically scaled.
+- No Android device/browser field test yet.

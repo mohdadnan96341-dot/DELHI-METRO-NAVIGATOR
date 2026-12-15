@@ -1,0 +1,13 @@
+Delhi Metro Navigator Build 07 — Test Report
+Release: v0.7.0
+Date: 2026-12-14
+
+Syntax checks: PASS
+Node test suite: 50 PASS / 0 FAIL
+Exhaustive route pairs: 75,625
+Unreachable pairs: 0
+Non-adjacent rail segments: 0
+Direction errors: 0
+Route-part errors: 0
+Coverage audit: generated; 0 invalid alias targets
+HTTP smoke test: 11/11 PASS

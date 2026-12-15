@@ -1,0 +1,14 @@
+Build 04 JavaScript syntax audit
+================================
+node --check passed for:
+- src/app.js
+- src/data.js
+- src/router.js
+- tests/router.test.js
+- scripts/exhaustive-route-audit.js
+- service-worker.js
+
+Result: 6/6 JavaScript files passed.
+JSON parsing: all bundled JSON files passed.
+Alias integrity: 97/97 aliases target a canonical station.
+CSP static check: no inline style attributes in application JS; no inline script block in index.html.

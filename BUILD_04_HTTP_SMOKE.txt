@@ -1,0 +1,18 @@
+Build 04 static HTTP smoke test
+===============================
+A local Python HTTP server was started on localhost. All requested assets returned HTTP 200:
+- /
+- /index.html
+- /styles.css
+- /src/app.js
+- /src/data.js
+- /src/router.js
+- /data/network.ncr.json
+- /data/station-aliases.json
+- /service-worker.js
+- /manifest.webmanifest
+
+Result: 9/9 HTTP asset checks passed.
+Note: This is a static HTTP smoke test, not a real Android browser/device test.
+
+Headless Chromium interaction test was attempted but the environment blocked navigation with ERR_BLOCKED_BY_ADMINISTRATOR. Therefore no browser UI/device interaction result is claimed.

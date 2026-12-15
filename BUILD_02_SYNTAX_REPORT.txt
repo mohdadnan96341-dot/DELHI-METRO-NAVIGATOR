@@ -1,0 +1,4 @@
+
+> delhi-metro-navigator@0.2.0 check
+> node --check src/app.js && node --check src/router.js && node --check src/data.js && node --check service-worker.js
+

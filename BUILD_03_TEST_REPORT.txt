@@ -1,0 +1,152 @@
+
+> delhi-metro-navigator@0.3.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: Build 03 has 13 DMRC corridor sequences including Pink Phase-IV
+ok 1 - Build 03 has 13 DMRC corridor sequences including Pink Phase-IV
+  ---
+  duration_ms: 1.652971
+  type: 'test'
+  ...
+# Subtest: Pink extension uses DMRC approved 8 intermediate stations
+ok 2 - Pink extension uses DMRC approved 8 intermediate stations
+  ---
+  duration_ms: 0.983918
+  type: 'test'
+  ...
+# Subtest: Pink extension joins the existing Pink network without a colour change
+ok 3 - Pink extension joins the existing Pink network without a colour change
+  ---
+  duration_ms: 0.266418
+  type: 'test'
+  ...
+# Subtest: station list is unique
+ok 4 - station list is unique
+  ---
+  duration_ms: 0.139884
+  type: 'test'
+  ...
+# Subtest: all sequences have at least two unique stations
+ok 5 - all sequences have at least two unique stations
+  ---
+  duration_ms: 0.194073
+  type: 'test'
+  ...
+# Subtest: Red Line terminal route
+ok 6 - Red Line terminal route
+  ---
+  duration_ms: 0.953385
+  type: 'test'
+  ...
+# Subtest: Yellow Line reverse direction is identified
+ok 7 - Yellow Line reverse direction is identified
+  ---
+  duration_ms: 0.248459
+  type: 'test'
+  ...
+# Subtest: Blue Vaishali branch route
+ok 8 - Blue Vaishali branch route
+  ---
+  duration_ms: 0.228283
+  type: 'test'
+  ...
+# Subtest: Yellow to Botanical Garden chooses a valid single-interchange route
+ok 9 - Yellow to Botanical Garden chooses a valid single-interchange route
+  ---
+  duration_ms: 4.561499
+  type: 'test'
+  ...
+# Subtest: Red and Violet route crosses Kashmere Gate
+ok 10 - Red and Violet route crosses Kashmere Gate
+  ---
+  duration_ms: 1.434554
+  type: 'test'
+  ...
+# Subtest: Airport Express joins Blue at Dwarka Sector 21
+ok 11 - Airport Express joins Blue at Dwarka Sector 21
+  ---
+  duration_ms: 0.522205
+  type: 'test'
+  ...
+# Subtest: Pink new extension connects Maujpur to Majlis Park
+ok 12 - Pink new extension connects Maujpur to Majlis Park
+  ---
+  duration_ms: 0.114805
+  type: 'test'
+  ...
+# Subtest: Pink extension provides an alternate route from Maujpur towards Majlis Park
+ok 13 - Pink extension provides an alternate route from Maujpur towards Majlis Park
+  ---
+  duration_ms: 0.203917
+  type: 'test'
+  ...
+# Subtest: Hindi alias resolves Rajiv Chowk
+ok 14 - Hindi alias resolves Rajiv Chowk
+  ---
+  duration_ms: 0.195629
+  type: 'test'
+  ...
+# Subtest: Hindi alias resolves Pink extension station
+ok 15 - Hindi alias resolves Pink extension station
+  ---
+  duration_ms: 0.143123
+  type: 'test'
+  ...
+# Subtest: English spelling normalization resolves station
+ok 16 - English spelling normalization resolves station
+  ---
+  duration_ms: 0.635781
+  type: 'test'
+  ...
+# Subtest: unknown alias rejected
+ok 17 - unknown alias rejected
+  ---
+  duration_ms: 1.586327
+  type: 'test'
+  ...
+# Subtest: interchange nodes are calculated
+ok 18 - interchange nodes are calculated
+  ---
+  duration_ms: 2.055057
+  type: 'test'
+  ...
+# Subtest: known data gaps remain explicit
+ok 19 - known data gaps remain explicit
+  ---
+  duration_ms: 0.527581
+  type: 'test'
+  ...
+# Subtest: dataset is not mislabeled as fully verified
+ok 20 - dataset is not mislabeled as fully verified
+  ---
+  duration_ms: 0.322868
+  type: 'test'
+  ...
+# Subtest: all route legs expose colour and direction
+ok 21 - all route legs expose colour and direction
+  ---
+  duration_ms: 7.057796
+  type: 'test'
+  ...
+# Subtest: all stations in the current DMRC dataset remain connected
+ok 22 - all stations in the current DMRC dataset remain connected
+  ---
+  duration_ms: 1.091502
+  type: 'test'
+  ...
+# Subtest: app uses CSP-safe classes instead of inline style attributes
+ok 23 - app uses CSP-safe classes instead of inline style attributes
+  ---
+  duration_ms: 26.353036
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 163.235575

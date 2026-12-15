@@ -1,0 +1,4 @@
+node --check src/app.js: PASS
+node --check src/router.js: PASS
+node --check src/data.js: PASS
+node --check service-worker.js: PASS

@@ -1,0 +1,12 @@
+Build: 25
+Version: 1.9.2
+Project: Delhi Metro Navigator
+Mode: Online-required station and route access; cached offline shell only
+Regression: 92 PASS / 0 FAIL
+Route pairs: 75,625; route graph errors: 0
+Security: 8/8 PASS
+Mobile HTTP smoke: 16/16 PASS
+Advertising: AdSense integration remains disabled until owner configures approved publisher/slot IDs and consent
+Deployment: Not deployed; HTTPS hosting required
+Android: Installable PWA, not a signed APK/AAB
+Data: DMRC station reconciliation remains partial; no live train feed

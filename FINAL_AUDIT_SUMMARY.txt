@@ -1,0 +1,41 @@
+Delhi Metro Navigator — Final 1.4.0 Audit
+
+Release: 1.4.0
+Scope: static bilingual PWA release hardening and deployment handoff.
+
+Automated validation:
+- Syntax checks: PASS
+- Regression tests: 58 PASS / 0 FAIL
+- Exhaustive ordered station pairs: 75,625
+- Unreachable route pairs: 0
+- Non-adjacent rail segments: 0
+- Direction errors: 0
+- Route-part errors: 0
+- Alias targets missing: 0
+- Static-host security/deployment configuration test: PASS
+
+Data inventory:
+- 275 distinct local station names
+- 15 line sequences
+- 305 station occurrences
+- 97 aliases
+- DMRC: 13 sequences / 273 occurrences / 244 local unique names
+- NMRC Aqua: 21 stations
+- HMRTC Rapid: 11 stations
+- Official station-by-station DMRC reconciliation: PARTIAL; no missing data is guessed
+
+Release safeguards:
+- Ads and analytics disabled by default
+- No private Sarthi endpoints or credentials
+- No fabricated DMRC total fare without validated distance
+- User-facing limitations remain disclosed
+- Static hosting headers and deployment handoff guide included
+
+Not completed because they require owner/operator authorization or unavailable feeds:
+- Public hosting/domain deployment
+- Google Play signing and submission
+- Live train status and real-time journey duration
+- Complete verified station facilities/platform/gate inventory
+- GPS-nearest-station and complete geographic map tiles
+
+Run `npm run audit:release` to reproduce automated validation.

@@ -1,0 +1,22 @@
+{
+  "release": "0.8.0",
+  "checks": {
+    "contentSecurityPolicyRetained": true,
+    "inlineEventHandlersAdded": false,
+    "inlineStyleAttributesAdded": false,
+    "dynamicUserTextEscaped": true,
+    "waypointResolvedAgainstCanonicalDataset": true,
+    "untrustedWaypointMarkupInserted": false,
+    "thirdPartyRuntimeScriptsAdded": false,
+    "analyticsOrTrackingAdded": false,
+    "newRemoteApiCallsAdded": false,
+    "localStorageRemainsDeviceLocal": true,
+    "recentJourneysRemainBounded": true,
+    "externalLinksUseNoopener": true
+  },
+  "limitations": [
+    "No live service feed or verified station coordinates",
+    "No verified DMRC station-to-station distance matrix; DMRC fares remain uncalculated when distance is unknown",
+    "No physical Android-device or field test"
+  ]
+}

@@ -1,0 +1,254 @@
+
+> delhi-metro-navigator@0.5.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: Build 05 includes DMRC, NMRC and HMRTC operator networks
+ok 1 - Build 05 includes DMRC, NMRC and HMRTC operator networks
+  ---
+  duration_ms: 1.733099
+  type: 'test'
+  ...
+# Subtest: Aqua Line has the 21 NMRC-listed stations in order
+ok 2 - Aqua Line has the 21 NMRC-listed stations in order
+  ---
+  duration_ms: 0.150986
+  type: 'test'
+  ...
+# Subtest: Rapid Metro has 11 HMRTC-listed stations and connects at Sikanderpur
+ok 3 - Rapid Metro has 11 HMRTC-listed stations and connects at Sikanderpur
+  ---
+  duration_ms: 0.199776
+  type: 'test'
+  ...
+# Subtest: Aqua and Rapid operators are kept separate from DMRC
+ok 4 - Aqua and Rapid operators are kept separate from DMRC
+  ---
+  duration_ms: 0.158226
+  type: 'test'
+  ...
+# Subtest: station list is unique and each line sequence has unique stations
+ok 5 - station list is unique and each line sequence has unique stations
+  ---
+  duration_ms: 0.148722
+  type: 'test'
+  ...
+# Subtest: all canonical station names resolve and Hindi aliases resolve Aqua and Rapid
+ok 6 - all canonical station names resolve and Hindi aliases resolve Aqua and Rapid
+  ---
+  duration_ms: 0.19546
+  type: 'test'
+  ...
+# Subtest: Aqua Sector 51 to Blue Sector 52 uses explicit walking transfer
+ok 7 - Aqua Sector 51 to Blue Sector 52 uses explicit walking transfer
+  ---
+  duration_ms: 1.493637
+  type: 'test'
+  ...
+# Subtest: Aqua to Botanical Garden includes Aqua rail segment, walkway and Blue segment
+ok 8 - Aqua to Botanical Garden includes Aqua rail segment, walkway and Blue segment
+  ---
+  duration_ms: 0.594881
+  type: 'test'
+  ...
+# Subtest: reverse Blue to Aqua journey uses the same walkway in reverse
+ok 9 - reverse Blue to Aqua journey uses the same walkway in reverse
+  ---
+  duration_ms: 2.121074
+  type: 'test'
+  ...
+# Subtest: Rapid Metro to Yellow Line changes at Sikanderpur
+ok 10 - Rapid Metro to Yellow Line changes at Sikanderpur
+  ---
+  duration_ms: 0.445908
+  type: 'test'
+  ...
+# Subtest: Yellow Line to Rapid Metro reverse route changes at Sikanderpur
+ok 11 - Yellow Line to Rapid Metro reverse route changes at Sikanderpur
+  ---
+  duration_ms: 0.382757
+  type: 'test'
+  ...
+# Subtest: DMRC Red Line terminal route and direction remain correct
+ok 12 - DMRC Red Line terminal route and direction remain correct
+  ---
+  duration_ms: 0.157926
+  type: 'test'
+  ...
+# Subtest: Yellow Line reverse direction remains correct
+ok 13 - Yellow Line reverse direction remains correct
+  ---
+  duration_ms: 0.211662
+  type: 'test'
+  ...
+# Subtest: Blue Vaishali branch route remains connected
+ok 14 - Blue Vaishali branch route remains connected
+  ---
+  duration_ms: 0.165847
+  type: 'test'
+  ...
+# Subtest: Yellow to Botanical Garden chooses a valid one-interchange route
+ok 15 - Yellow to Botanical Garden chooses a valid one-interchange route
+  ---
+  duration_ms: 1.039548
+  type: 'test'
+  ...
+# Subtest: Red and Violet route crosses Kashmere Gate
+ok 16 - Red and Violet route crosses Kashmere Gate
+  ---
+  duration_ms: 0.759066
+  type: 'test'
+  ...
+# Subtest: Airport Express joins Blue at Dwarka Sector 21
+ok 17 - Airport Express joins Blue at Dwarka Sector 21
+  ---
+  duration_ms: 0.466047
+  type: 'test'
+  ...
+# Subtest: Pink Phase-IV extension path remains continuous
+ok 18 - Pink Phase-IV extension path remains continuous
+  ---
+  duration_ms: 0.395806
+  type: 'test'
+  ...
+# Subtest: NMRC Aqua weekday fare bands are applied to pure Aqua trips
+ok 19 - NMRC Aqua weekday fare bands are applied to pure Aqua trips
+  ---
+  duration_ms: 0.551669
+  type: 'test'
+  ...
+# Subtest: NMRC Aqua Sunday and national holiday fares use official bands
+ok 20 - NMRC Aqua Sunday and national holiday fares use official bands
+  ---
+  duration_ms: 0.247704
+  type: 'test'
+  ...
+# Subtest: mixed Aqua and DMRC route shows only partial Aqua fare, never a false total
+ok 21 - mixed Aqua and DMRC route shows only partial Aqua fare, never a false total
+  ---
+  duration_ms: 0.200366
+  type: 'test'
+  ...
+# Subtest: DMRC distance-based fare is not guessed; Rapid-only route uses flat fare
+ok 22 - DMRC distance-based fare is not guessed; Rapid-only route uses flat fare
+  ---
+  duration_ms: 0.664961
+  type: 'test'
+  ...
+# Subtest: route legs expose line colour, operator, ordered stations and direction
+ok 23 - route legs expose line colour, operator, ordered stations and direction
+  ---
+  duration_ms: 0.11934
+  type: 'test'
+  ...
+# Subtest: corridor lengths are not used as route-specific distance or time
+ok 24 - corridor lengths are not used as route-specific distance or time
+  ---
+  duration_ms: 0.102186
+  type: 'test'
+  ...
+# Subtest: interchange list includes Aqua walkway and Sikanderpur interchange
+ok 25 - interchange list includes Aqua walkway and Sikanderpur interchange
+  ---
+  duration_ms: 0.669418
+  type: 'test'
+  ...
+# Subtest: all stations in the integrated graph are connected
+ok 26 - all stations in the integrated graph are connected
+  ---
+  duration_ms: 0.48957
+  type: 'test'
+  ...
+# Subtest: dataset explicitly records remaining fare, distance and live-data gaps
+ok 27 - dataset explicitly records remaining fare, distance and live-data gaps
+  ---
+  duration_ms: 0.268194
+  type: 'test'
+  ...
+# Subtest: CSP regression: app has no inline style attributes
+ok 28 - CSP regression: app has no inline style attributes
+  ---
+  duration_ms: 15.521678
+  type: 'test'
+  ...
+# Subtest: service worker cache is versioned for Build 05 and precaches all data files
+ok 29 - service worker cache is versioned for Build 05 and precaches all data files
+  ---
+  duration_ms: 1.102307
+  type: 'test'
+  ...
+# Subtest: fare selector and official operator links exist in the UI
+ok 30 - fare selector and official operator links exist in the UI
+  ---
+  duration_ms: 0.987523
+  type: 'test'
+  ...
+# Subtest: all line IDs have static CSS color classes
+ok 31 - all line IDs have static CSS color classes
+  ---
+  duration_ms: 0.947095
+  type: 'test'
+  ...
+# Subtest: all Hindi/alternate aliases point to an existing canonical station
+ok 32 - all Hindi/alternate aliases point to an existing canonical station
+  ---
+  duration_ms: 0.313378
+  type: 'test'
+  ...
+# Subtest: network data identifies all three operators and retains explicit coverage discrepancy
+ok 33 - network data identifies all three operators and retains explicit coverage discrepancy
+  ---
+  duration_ms: 2.462783
+  type: 'test'
+  ...
+# Subtest: Build 05 bundles the official operator network snapshot without conflating counting units
+ok 34 - Build 05 bundles the official operator network snapshot without conflating counting units
+  ---
+  duration_ms: 4.153883
+  type: 'test'
+  ...
+# Subtest: DMRC official fare slabs are stored but not guessed without verified route distance
+ok 35 - DMRC official fare slabs are stored but not guessed without verified route distance
+  ---
+  duration_ms: 1.210352
+  type: 'test'
+  ...
+# Subtest: Rapid Metro official flat fare is calculated as ₹20
+ok 36 - Rapid Metro official flat fare is calculated as ₹20
+  ---
+  duration_ms: 0.186698
+  type: 'test'
+  ...
+# Subtest: Rapid Metro plus DMRC journey displays only the known Rapid fare as partial
+ok 37 - Rapid Metro plus DMRC journey displays only the known Rapid fare as partial
+  ---
+  duration_ms: 0.316373
+  type: 'test'
+  ...
+# Subtest: DMRC holiday fare slabs match official page values
+ok 38 - DMRC holiday fare slabs match official page values
+  ---
+  duration_ms: 1.017726
+  type: 'test'
+  ...
+# Subtest: DMRC fare calculator applies official distance bands when verified segment distance is supplied
+ok 39 - DMRC fare calculator applies official distance bands when verified segment distance is supplied
+  ---
+  duration_ms: 0.22338
+  type: 'test'
+  ...
+# Subtest: DMRC fare calculator rejects missing or negative distance instead of estimating
+ok 40 - DMRC fare calculator rejects missing or negative distance instead of estimating
+  ---
+  duration_ms: 0.243799
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 124.972811

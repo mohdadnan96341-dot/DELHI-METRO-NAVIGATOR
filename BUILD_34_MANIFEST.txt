@@ -1,0 +1,24 @@
+Delhi Metro Navigator — Build 34 / Version 1.14.0
+Part 4: Accessibility and offline reliability hardening
+
+Changes:
+- Keyboard skip link and main landmark
+- Accessible route result live-region behavior
+- Reduced-motion and visible focus support retained
+- New 11-check accessibility structure audit
+- New 10-check offline precache and service-worker integrity audit
+- Package, manifest, footer and service-worker cache version synchronized
+
+Validation:
+- 132 regression assertions PASS / 0 FAIL
+- Accessibility 11/11
+- Offline integrity 10/10
+- Production preflight 21/21
+- Security 8/8
+- Mobile HTTP smoke 16/16
+- Exhaustive routing 75,076 pairs; 0 graph defects
+- Fare safety 7/7
+- Station inventory and all network audits PASS
+
+No hosting, APK/AAB signing, or Play Store publication performed.
+See BUILD_34_FINAL_AUDIT.md and RELEASE_1_14_0_NOTES.md.

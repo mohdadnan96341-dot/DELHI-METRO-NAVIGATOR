@@ -1,0 +1,13 @@
+Local static HTTP smoke test — 14 Dec 2026
+GET /: 200
+GET /index.html: 200
+GET /styles.css: 200
+GET /src/app.js: 200
+GET /src/data.js: 200
+GET /src/router.js: 200
+GET /data/network.ncr.json: 200
+GET /data/station-aliases.json: 200
+GET /manifest.webmanifest: 200
+GET /service-worker.js: 200
+GET /icon.svg: 200
+Result: 11/11 assets returned HTTP 200.

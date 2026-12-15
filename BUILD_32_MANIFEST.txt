@@ -1,0 +1,30 @@
+Delhi Metro Navigator — Build 32 / 1.12.0
+Part 3: Mobile app experience and design
+
+Core updates:
+- Mobile-first home layout and section navigation
+- Live keyboard-friendly origin/destination station suggestions
+- Clear route and reset route deep-link query
+- Searchable network-line map by line/station
+- Touch ergonomics, focus states, safe-area and reduced-motion styling
+- PWA manifest and service-worker cache version 1.12.0
+
+Validation:
+- Syntax checks PASS
+- 124 regression tests PASS / 0 FAIL
+- 75,076 exhaustive route pairs: 0 defects
+- 75,076 route-option pairs: 0 invalid/duplicate options
+- Fare safety 7/7 PASS
+- Operator inventory PASS: DMRC 271 + NMRC 21 + HMRTC 11 = 303
+- Coverage: 274 unique names, 15 line sequences, 305 occurrences, 103 aliases
+- Station reconciliation PASS
+- Network status PASS
+- Security 8/8 PASS
+- Part 1 inventory PASS
+- Mobile HTTP smoke 16/16 PASS
+- HTML: 36 unique IDs, no duplicate IDs, no broken internal anchors
+
+Boundaries:
+No journey distance in UI; no fabricated live status, duration, facilities, platform/gate data or DMRC fare without verified distance. Not an official operator app. No hosting, APK/AAB generation or Play Store publication completed.
+
+See BUILD_32_FINAL_AUDIT.md and RELEASE_1_12_0_NOTES.md.

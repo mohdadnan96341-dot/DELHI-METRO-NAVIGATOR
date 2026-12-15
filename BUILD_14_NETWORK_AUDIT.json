@@ -1,0 +1,65 @@
+
+> delhi-metro-navigator@0.14.0 audit:coverage
+> node scripts/network-coverage-audit.js
+
+{
+  "localDataset": {
+    "uniqueCanonicalNames": 275,
+    "lineSequences": 15,
+    "stationOccurrences": 305,
+    "aliasCount": 97
+  },
+  "operators": {
+    "DMRC": {
+      "lineSequences": 13,
+      "stationOccurrences": 273,
+      "uniqueCanonicalNames": 244,
+      "lineIds": [
+        "red",
+        "yellow",
+        "blue-main",
+        "blue-vaishali",
+        "green-main",
+        "green-kirti",
+        "violet",
+        "pink",
+        "pink-north-extension",
+        "magenta",
+        "magenta-north-extension",
+        "grey",
+        "orange"
+      ]
+    },
+    "NMRC": {
+      "lineSequences": 1,
+      "stationOccurrences": 21,
+      "uniqueCanonicalNames": 21,
+      "lineIds": [
+        "aqua"
+      ]
+    },
+    "HMRTC": {
+      "lineSequences": 1,
+      "stationOccurrences": 11,
+      "uniqueCanonicalNames": 11,
+      "lineIds": [
+        "rapid"
+      ]
+    }
+  },
+  "reconciliation": {
+    "unknownAliasTargets": [],
+    "repeatedNamesAcrossOperators": [
+      {
+        "station": "Sikanderpur",
+        "operators": [
+          "DMRC",
+          "HMRTC"
+        ]
+      }
+    ],
+    "officialCountsAreOperatorCounts": true,
+    "localUniqueNamesAreNotClaimedAsOfficialCoverage": true,
+    "status": "PARTIAL_RECONCILIATION_REQUIRED"
+  }
+}

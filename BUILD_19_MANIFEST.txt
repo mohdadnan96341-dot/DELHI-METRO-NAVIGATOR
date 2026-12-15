@@ -1,0 +1,8 @@
+Delhi Metro Navigator
+Build: 19
+Version: 0.19.0
+Base: Build 18
+Feature: Official Delhi Metro Sarthi app reference link; release metadata and PWA cache synchronized.
+Tests: 50 PASS / 0 FAIL
+Route audit: 75,625 ordered pairs; 0 unreachable; 0 direction errors.
+Coverage audit: 275 local canonical station names; official reconciliation remains partial.

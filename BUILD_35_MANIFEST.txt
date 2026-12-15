@@ -1,0 +1,15 @@
+Delhi Metro Navigator — Build 35 / Version 1.15.0
+Part 5: Release engineering and CI quality gates
+
+Added:
+- .github/workflows/quality-gates.yml
+- scripts/release-engineering-audit.js
+- tests/build35-release-engineering.test.js
+- reports/RELEASE_ENGINEERING_AUDIT.json
+- reports/BUILD_35_SECURITY_AUDIT.json
+- BUILD_35_FINAL_AUDIT.md
+- RELEASE_1_15_0_NOTES.md
+
+Local validation: 136 regression PASS; release engineering 7/7; accessibility 11/11; offline 10/10; preflight 21/21; security 8/8; mobile HTTP 16/16. Exhaustive route audit: 75,076 pairs, zero defects. See BUILD_35_FINAL_AUDIT.md for full boundaries.
+
+GitHub-hosted CI is configured but not run (repository not connected). No deployment, Android package signing, or Play Store publication.

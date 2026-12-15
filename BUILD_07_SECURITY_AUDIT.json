@@ -1,0 +1,19 @@
+{
+  "release": "0.7.0",
+  "checks": {
+    "contentSecurityPolicyRetained": true,
+    "inlineEventHandlersAdded": false,
+    "inlineStyleAttributesAdded": false,
+    "dynamicUserTextEscaped": true,
+    "thirdPartyRuntimeScriptsAdded": false,
+    "analyticsOrTrackingAdded": false,
+    "newRemoteApiCallsAdded": false,
+    "localStorageRemainsDeviceLocal": true,
+    "externalLinksUseNoopener": true
+  },
+  "knownLimitations": [
+    "No live service data",
+    "No verified station coordinates",
+    "No physical Android field test"
+  ]
+}

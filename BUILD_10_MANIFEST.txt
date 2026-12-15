@@ -1,0 +1,6 @@
+Delhi Metro Navigator Build 10
+Version: 0.10.0
+Purpose: remove out-of-scope features; focus on station-to-station navigation, line/direction/interchange and reliable fare display.
+Tests: 34 PASS / 0 FAIL
+Exhaustive route pairs: 75,625; route errors: 0
+Coverage: 275 canonical names; 305 line-sequence occurrences; 97 aliases; partial reconciliation explicitly retained.

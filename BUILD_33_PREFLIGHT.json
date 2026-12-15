@@ -1,0 +1,112 @@
+{
+  "total": 21,
+  "passed": 21,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "required:index.html",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:privacy.html",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:manifest.webmanifest",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:service-worker.js",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:styles.css",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:src/app.js",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:src/router.js",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:src/data.js",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:data/network.ncr.json",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:data/station-aliases.json",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:icons/icon-192.png",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "required:icons/icon-512.png",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "name": "manifest-version-matches-package",
+      "ok": true,
+      "detail": "1.12.0"
+    },
+    {
+      "name": "manifest-icons-exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "service-worker-cache-version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "precache-assets-exist",
+      "ok": true,
+      "detail": "all referenced assets exist"
+    },
+    {
+      "name": "https-security-headers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "service-worker-not-cached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-fake-assetlinks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy-page-present-and-linked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-distance-result-field",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

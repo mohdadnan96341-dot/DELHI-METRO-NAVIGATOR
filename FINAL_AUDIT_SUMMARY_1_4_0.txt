@@ -1,0 +1,39 @@
+DELHI METRO NAVIGATOR — FINAL 1.4.0
+
+COMPLETED IN THIS RELEASE
+- Installable bilingual mobile PWA with install prompt and 192/512 PNG icons.
+- Offline app shell includes route data, code, styles, icons and privacy policy.
+- Station directory includes operator-specific official station information links.
+- Public privacy policy page and Play Store listing draft / feature graphic.
+- Static hosting security headers, CSP and deployment / Android publishing instructions.
+- Ads and analytics disabled by default; no private Sarthi endpoint used.
+- Conservative fare handling retained; no unsupported DMRC total fare or distance is invented.
+
+FINAL AUTOMATED AUDIT
+- Syntax checks: PASS.
+- Regression tests: 63 PASS / 0 FAIL.
+- Exhaustive ordered station pairs: 75,625.
+- Unreachable pairs: 0.
+- Non-adjacent rail segments: 0.
+- Direction errors: 0.
+- Route-part errors: 0.
+- HTTP smoke test: 15/15 resources HTTP 200.
+- Security checks: 8/8 PASS.
+- ZIP integrity: checked separately at packaging.
+
+DATA COVERAGE
+- 275 distinct local canonical station names.
+- 15 line sequences; 305 station occurrences; 97 aliases.
+- DMRC local: 13 sequences / 273 occurrences / 244 unique names.
+- NMRC Aqua: 21 stations.
+- HMRTC Rapid: 11 stations.
+- Coverage status remains PARTIAL_RECONCILIATION_REQUIRED. Official operator totals and globally unique local station names use different counting conventions. No missing DMRC station names are guessed.
+
+NOT AVAILABLE WITHOUT OPERATOR / ACCOUNT AUTHORIZATION
+- Official live train status, live vehicle positions, exact real-time duration and live first/last-train feed.
+- Complete verified station platforms, gates and facilities data; GPS-nearest-station and geographic tile map.
+- Final DMRC row-by-row station reconciliation where authoritative public sources conflict or are incomplete.
+- Public hosting deployment, custom domain, signed Android APK/AAB and Google Play submission.
+
+PLAY STORE DEPENDENCIES
+A production HTTPS domain, permanent Android package ID, signing certificate, Digital Asset Links fingerprint, Play Console owner access and owner-supplied contact/legal declarations are required. The ZIP is a PWA source package, not an AAB. See ANDROID_PUBLISHING_CHECKLIST.md.

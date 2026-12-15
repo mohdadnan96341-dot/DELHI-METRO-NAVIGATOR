@@ -1,0 +1,128 @@
+
+> delhi-metro-navigator@0.2.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: Build 02 includes 12 DMRC corridor sequences
+ok 1 - Build 02 includes 12 DMRC corridor sequences
+  ---
+  duration_ms: 4.043502
+  type: 'test'
+  ...
+# Subtest: station data file is loaded from the official DMRC dataset
+ok 2 - station data file is loaded from the official DMRC dataset
+  ---
+  duration_ms: 0.219777
+  type: 'test'
+  ...
+# Subtest: canonical station list is unique
+ok 3 - canonical station list is unique
+  ---
+  duration_ms: 0.315209
+  type: 'test'
+  ...
+# Subtest: all corridor sequences have at least two stations
+ok 4 - all corridor sequences have at least two stations
+  ---
+  duration_ms: 0.246255
+  type: 'test'
+  ...
+# Subtest: Red Line Shaheed Sthal to Rithala
+ok 5 - Red Line Shaheed Sthal to Rithala
+  ---
+  duration_ms: 1.240388
+  type: 'test'
+  ...
+# Subtest: Yellow Line Samaypur Badli to Millennium City Centre
+ok 6 - Yellow Line Samaypur Badli to Millennium City Centre
+  ---
+  duration_ms: 0.351889
+  type: 'test'
+  ...
+# Subtest: Blue Vaishali branch connects through Yamuna Bank
+ok 7 - Blue Vaishali branch connects through Yamuna Bank
+  ---
+  duration_ms: 0.35559
+  type: 'test'
+  ...
+# Subtest: Yellow and Magenta connect at Hauz Khas
+ok 8 - Yellow and Magenta connect at Hauz Khas
+  ---
+  duration_ms: 4.325641
+  type: 'test'
+  ...
+# Subtest: Red and Violet connect at Kashmere Gate
+ok 9 - Red and Violet connect at Kashmere Gate
+  ---
+  duration_ms: 1.381035
+  type: 'test'
+  ...
+# Subtest: Blue and Pink connect at Rajouri Garden
+ok 10 - Blue and Pink connect at Rajouri Garden
+  ---
+  duration_ms: 1.144019
+  type: 'test'
+  ...
+# Subtest: Airport Express joins Blue at Dwarka Sector 21
+ok 11 - Airport Express joins Blue at Dwarka Sector 21
+  ---
+  duration_ms: 0.757975
+  type: 'test'
+  ...
+# Subtest: Magenta extension connects at Majlis Park
+ok 12 - Magenta extension connects at Majlis Park
+  ---
+  duration_ms: 1.39991
+  type: 'test'
+  ...
+# Subtest: unknown station rejected
+ok 13 - unknown station rejected
+  ---
+  duration_ms: 0.24293
+  type: 'test'
+  ...
+# Subtest: same origin and destination is zero leg
+ok 14 - same origin and destination is zero leg
+  ---
+  duration_ms: 0.159033
+  type: 'test'
+  ...
+# Subtest: Pink Phase-IV gap remains explicit
+ok 15 - Pink Phase-IV gap remains explicit
+  ---
+  duration_ms: 0.163808
+  type: 'test'
+  ...
+# Subtest: dataset not mislabeled as fully verified
+ok 16 - dataset not mislabeled as fully verified
+  ---
+  duration_ms: 0.220254
+  type: 'test'
+  ...
+# Subtest: no corridor repeats a station within its own sequence
+ok 17 - no corridor repeats a station within its own sequence
+  ---
+  duration_ms: 0.292683
+  type: 'test'
+  ...
+# Subtest: all 235 stations belong to one connected route graph
+ok 18 - all 235 stations belong to one connected route graph
+  ---
+  duration_ms: 0.487455
+  type: 'test'
+  ...
+# Subtest: route planner prefers fewer interchanges over fewer station hops
+ok 19 - route planner prefers fewer interchanges over fewer station hops
+  ---
+  duration_ms: 0.68488
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 139.791952

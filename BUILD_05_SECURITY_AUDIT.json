@@ -1,0 +1,9 @@
+{
+  "noInlineEventHandlers": true,
+  "noInlineScripts": true,
+  "noInlineStyleAttributes": true,
+  "CSPPresent": true,
+  "escapeHtmlUsed": true,
+  "serviceWorkerVersion": true,
+  "allCssLineColors": true
+}

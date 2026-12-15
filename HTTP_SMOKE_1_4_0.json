@@ -1,0 +1,77 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "bytes": 15494
+  },
+  {
+    "path": "/index.html",
+    "status": 200,
+    "bytes": 15494
+  },
+  {
+    "path": "/privacy.html",
+    "status": 200,
+    "bytes": 1837
+  },
+  {
+    "path": "/styles.css",
+    "status": 200,
+    "bytes": 14055
+  },
+  {
+    "path": "/manifest.webmanifest",
+    "status": 200,
+    "bytes": 705
+  },
+  {
+    "path": "/service-worker.js",
+    "status": 200,
+    "bytes": 1311
+  },
+  {
+    "path": "/icon.svg",
+    "status": 200,
+    "bytes": 247
+  },
+  {
+    "path": "/icons/icon-192.png",
+    "status": 200,
+    "bytes": 922
+  },
+  {
+    "path": "/icons/icon-512.png",
+    "status": 200,
+    "bytes": 2713
+  },
+  {
+    "path": "/src/app.js",
+    "status": 200,
+    "bytes": 12527
+  },
+  {
+    "path": "/src/ads.js",
+    "status": 200,
+    "bytes": 1057
+  },
+  {
+    "path": "/src/data.js",
+    "status": 200,
+    "bytes": 4096
+  },
+  {
+    "path": "/src/router.js",
+    "status": 200,
+    "bytes": 8623
+  },
+  {
+    "path": "/data/network.ncr.json",
+    "status": 200,
+    "bytes": 21455
+  },
+  {
+    "path": "/data/station-aliases.json",
+    "status": 200,
+    "bytes": 5344
+  }
+]

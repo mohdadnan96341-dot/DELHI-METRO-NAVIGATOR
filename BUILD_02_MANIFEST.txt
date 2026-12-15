@@ -1,0 +1,9 @@
+DELHI METRO NAVIGATOR BUILD 02
+Version: 0.2.0
+Dataset: 12 corridor/branch sequences; 263 line-station entries; 235 unique station names
+Automated tests: 19 PASS / 0 FAIL
+JavaScript syntax: PASS
+HTTP smoke: PASS
+ZIP integrity: pending package creation
+Known gaps: Pink Phase-IV full sequence, NMRC Aqua, Rapid Metro, fares, timetable, gates, live service status, GPS, Android device testing.
+See BUILD_02_FINAL_AUDIT.md and docs/DATA_AUDIT_BUILD_02.md.

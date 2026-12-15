@@ -1,0 +1,5 @@
+Delhi Metro Navigator Build 07
+Version: 0.7.0
+Base: Build 06 (v0.6.0)
+Main additions: alternate route comparison, print/PDF itinerary, official operator links, operator-wise coverage audit.
+Commands: npm run check ; npm test ; npm run audit:routes ; npm run audit:coverage

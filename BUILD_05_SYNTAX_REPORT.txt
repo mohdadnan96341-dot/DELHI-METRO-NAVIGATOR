@@ -1,0 +1,7 @@
+Build 05 syntax validation
+- src/app.js: PASS
+- src/router.js: PASS
+- src/data.js: PASS
+- service-worker.js: PASS
+- data/network.ncr.json: PASS (JSON.parse)
+- data/station-aliases.json: PASS (JSON.parse)

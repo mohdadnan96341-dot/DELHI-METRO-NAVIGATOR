@@ -1,0 +1,14 @@
+Build 06 automated regression report
+Date: 2026-12-14
+npm run check: PASS
+npm test: 46 PASS, 0 FAIL
+Exhaustive route audit:
+- Stations: 275
+- Line sequences: 15
+- Ordered origin/destination pairs: 75,625
+- Unreachable pairs: 0
+- Non-adjacent rail segments: 0
+- Direction errors: 0
+- Route-part errors: 0
+HTTP smoke: 11/11 assets HTTP 200
+Static security checks: all passed

@@ -1,0 +1,9 @@
+{
+  "stations": 275,
+  "lineSequences": 15,
+  "stationPairs": 75625,
+  "unreachablePairs": 0,
+  "nonAdjacentRailSegments": 0,
+  "directionErrors": 0,
+  "routePartErrors": 0
+}

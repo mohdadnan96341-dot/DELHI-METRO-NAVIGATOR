@@ -1,0 +1,6 @@
+Delhi Metro Navigator Build 05
+Version: v0.5.0
+Base: Build 04 v0.4.0
+Official data snapshot: GNCTD 2026-27 Volume I, MRTS pp. 51-52
+Features: 303 operator-counted station snapshot, DMRC distance-based fare rules, HMRTC ₹20 flat fare, operator-wise partial fare safeguards.
+No invented station-to-station distances or DMRC journey totals.

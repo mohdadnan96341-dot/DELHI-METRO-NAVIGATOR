@@ -1,0 +1,10 @@
+Delhi Metro Navigator Build 08 — Test Report
+Release: v0.8.0
+
+Syntax checks: PASS
+Automated test suite: 56 PASS / 0 FAIL
+Exhaustive route audit: 275 stations; 75,625 ordered pairs; 0 unreachable pairs; 0 non-adjacent rail segments; 0 direction errors; 0 route-part errors.
+Coverage audit: 275 canonical names; 305 line-sequence occurrences; 97 aliases; 0 invalid alias targets; DMRC/NMRC/HMRTC counts remain separately reported; partial reconciliation status retained.
+Waypoint tests: required order; disconnected waypoint stage; endpoint/empty waypoint fallback; shareable URL; canonical station validation.
+Security regression: CSP retained; no inline handlers/styles added; dynamic values remain escaped; no new remote calls or third-party runtime scripts.
+HTTP smoke test: 11/11 local assets returned HTTP 200.

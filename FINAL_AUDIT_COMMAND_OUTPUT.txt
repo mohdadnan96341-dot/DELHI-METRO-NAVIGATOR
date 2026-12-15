@@ -1,0 +1,528 @@
+
+> delhi-metro-navigator@1.5.0 audit:release
+> npm run check && npm test && npm run audit:routes && npm run audit:coverage && npm run audit:sources
+
+
+> delhi-metro-navigator@1.5.0 check
+> node --check src/app.js && node --check src/router.js && node --check src/data.js && node --check service-worker.js && node --check src/ads.js
+
+
+> delhi-metro-navigator@1.5.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: PWA manifest declares valid app icons and standalone display
+ok 1 - PWA manifest declares valid app icons and standalone display
+  ---
+  duration_ms: 1.030709
+  type: 'test'
+  ...
+# Subtest: offline cache includes privacy, icons, route data and app modules
+ok 2 - offline cache includes privacy, icons, route data and app modules
+  ---
+  duration_ms: 0.292527
+  type: 'test'
+  ...
+# Subtest: station directory offers operator-owned station information
+ok 3 - station directory offers operator-owned station information
+  ---
+  duration_ms: 0.208832
+  type: 'test'
+  ...
+# Subtest: privacy policy is linked from the app and explains local processing
+ok 4 - privacy policy is linked from the app and explains local processing
+  ---
+  duration_ms: 0.64302
+  type: 'test'
+  ...
+# Subtest: Play handoff documents required signing and domain ownership
+ok 5 - Play handoff documents required signing and domain ownership
+  ---
+  duration_ms: 0.243153
+  type: 'test'
+  ...
+# Subtest: Build 10 includes DMRC, NMRC and HMRTC operator networks
+ok 6 - Build 10 includes DMRC, NMRC and HMRTC operator networks
+  ---
+  duration_ms: 1.367953
+  type: 'test'
+  ...
+# Subtest: Aqua Line has the 21 NMRC-listed stations in order
+ok 7 - Aqua Line has the 21 NMRC-listed stations in order
+  ---
+  duration_ms: 0.161662
+  type: 'test'
+  ...
+# Subtest: Rapid Metro has 11 HMRTC-listed stations and connects at Sikanderpur
+ok 8 - Rapid Metro has 11 HMRTC-listed stations and connects at Sikanderpur
+  ---
+  duration_ms: 0.149494
+  type: 'test'
+  ...
+# Subtest: Aqua and Rapid operators are kept separate from DMRC
+ok 9 - Aqua and Rapid operators are kept separate from DMRC
+  ---
+  duration_ms: 0.118387
+  type: 'test'
+  ...
+# Subtest: station list is unique and each line sequence has unique stations
+ok 10 - station list is unique and each line sequence has unique stations
+  ---
+  duration_ms: 0.230624
+  type: 'test'
+  ...
+# Subtest: all canonical station names resolve and Hindi aliases resolve Aqua and Rapid
+ok 11 - all canonical station names resolve and Hindi aliases resolve Aqua and Rapid
+  ---
+  duration_ms: 0.15402
+  type: 'test'
+  ...
+# Subtest: Aqua Sector 51 to Blue Sector 52 uses explicit walking transfer
+ok 12 - Aqua Sector 51 to Blue Sector 52 uses explicit walking transfer
+  ---
+  duration_ms: 0.875167
+  type: 'test'
+  ...
+# Subtest: Aqua to Botanical Garden includes Aqua rail segment, walkway and Blue segment
+ok 13 - Aqua to Botanical Garden includes Aqua rail segment, walkway and Blue segment
+  ---
+  duration_ms: 0.347779
+  type: 'test'
+  ...
+# Subtest: reverse Blue to Aqua journey uses the same walkway in reverse
+ok 14 - reverse Blue to Aqua journey uses the same walkway in reverse
+  ---
+  duration_ms: 0.465585
+  type: 'test'
+  ...
+# Subtest: Rapid Metro to Yellow Line changes at Sikanderpur
+ok 15 - Rapid Metro to Yellow Line changes at Sikanderpur
+  ---
+  duration_ms: 0.577623
+  type: 'test'
+  ...
+# Subtest: Yellow Line to Rapid Metro reverse route changes at Sikanderpur
+ok 16 - Yellow Line to Rapid Metro reverse route changes at Sikanderpur
+  ---
+  duration_ms: 0.252918
+  type: 'test'
+  ...
+# Subtest: DMRC Red Line terminal route and direction remain correct
+ok 17 - DMRC Red Line terminal route and direction remain correct
+  ---
+  duration_ms: 0.150334
+  type: 'test'
+  ...
+# Subtest: Yellow Line reverse direction remains correct
+ok 18 - Yellow Line reverse direction remains correct
+  ---
+  duration_ms: 0.146969
+  type: 'test'
+  ...
+# Subtest: Blue Vaishali branch route remains connected
+ok 19 - Blue Vaishali branch route remains connected
+  ---
+  duration_ms: 0.255261
+  type: 'test'
+  ...
+# Subtest: Yellow to Botanical Garden chooses a valid one-interchange route
+ok 20 - Yellow to Botanical Garden chooses a valid one-interchange route
+  ---
+  duration_ms: 0.727466
+  type: 'test'
+  ...
+# Subtest: Red and Violet route crosses Kashmere Gate
+ok 21 - Red and Violet route crosses Kashmere Gate
+  ---
+  duration_ms: 0.587928
+  type: 'test'
+  ...
+# Subtest: Airport Express joins Blue at Dwarka Sector 21
+ok 22 - Airport Express joins Blue at Dwarka Sector 21
+  ---
+  duration_ms: 0.818673
+  type: 'test'
+  ...
+# Subtest: Pink Phase-IV extension path remains continuous
+ok 23 - Pink Phase-IV extension path remains continuous
+  ---
+  duration_ms: 0.102994
+  type: 'test'
+  ...
+# Subtest: NMRC Aqua weekday fare bands are applied to pure Aqua trips
+ok 24 - NMRC Aqua weekday fare bands are applied to pure Aqua trips
+  ---
+  duration_ms: 0.262572
+  type: 'test'
+  ...
+# Subtest: NMRC Aqua Sunday and national holiday fares use official bands
+ok 25 - NMRC Aqua Sunday and national holiday fares use official bands
+  ---
+  duration_ms: 0.131106
+  type: 'test'
+  ...
+# Subtest: mixed Aqua and DMRC route shows only partial Aqua fare, never a false total
+ok 26 - mixed Aqua and DMRC route shows only partial Aqua fare, never a false total
+  ---
+  duration_ms: 0.329202
+  type: 'test'
+  ...
+# Subtest: interchange list includes Aqua walkway and Sikanderpur interchange
+ok 27 - interchange list includes Aqua walkway and Sikanderpur interchange
+  ---
+  duration_ms: 0.619435
+  type: 'test'
+  ...
+# Subtest: all stations in the integrated graph are connected
+ok 28 - all stations in the integrated graph are connected
+  ---
+  duration_ms: 0.341891
+  type: 'test'
+  ...
+# Subtest: dataset explicitly records remaining fare, distance and live-data gaps
+ok 29 - dataset explicitly records remaining fare, distance and live-data gaps
+  ---
+  duration_ms: 0.204375
+  type: 'test'
+  ...
+# Subtest: CSP regression: app has no inline style attributes
+ok 30 - CSP regression: app has no inline style attributes
+  ---
+  duration_ms: 15.839665
+  type: 'test'
+  ...
+# Subtest: service worker cache is versioned for current release and precaches all data files
+ok 31 - service worker cache is versioned for current release and precaches all data files
+  ---
+  duration_ms: 1.161695
+  type: 'test'
+  ...
+# Subtest: fare day selector and official fare sources remain wired
+ok 32 - fare day selector and official fare sources remain wired
+  ---
+  duration_ms: 1.17832
+  type: 'test'
+  ...
+# Subtest: all line IDs have static CSS color classes
+ok 33 - all line IDs have static CSS color classes
+  ---
+  duration_ms: 0.907025
+  type: 'test'
+  ...
+# Subtest: all Hindi/alternate aliases point to an existing canonical station
+ok 34 - all Hindi/alternate aliases point to an existing canonical station
+  ---
+  duration_ms: 0.208301
+  type: 'test'
+  ...
+# Subtest: network data identifies all three operators and retains explicit coverage discrepancy
+ok 35 - network data identifies all three operators and retains explicit coverage discrepancy
+  ---
+  duration_ms: 6.139831
+  type: 'test'
+  ...
+# Subtest: Build 10 removes out-of-scope waypoint, preference, favourites, recent and print controls
+ok 36 - Build 10 removes out-of-scope waypoint, preference, favourites, recent and print controls
+  ---
+  duration_ms: 1.312791
+  type: 'test'
+  ...
+# Subtest: Build 10 keeps station-to-station route, fare day selector and selected route map
+ok 37 - Build 10 keeps station-to-station route, fare day selector and selected route map
+  ---
+  duration_ms: 2.172335
+  type: 'test'
+  ...
+# Subtest: Build 10 route map lists every station in route order and does not display distance
+ok 38 - Build 10 route map lists every station in route order and does not display distance
+  ---
+  duration_ms: 0.581589
+  type: 'test'
+  ...
+# Subtest: Build 10 service worker cache version matches package release
+ok 39 - Build 10 service worker cache version matches package release
+  ---
+  duration_ms: 1.605088
+  type: 'test'
+  ...
+# Subtest: Build 11 ad slots remain fail-closed until publisher setup and explicit consent
+ok 40 - Build 11 ad slots remain fail-closed until publisher setup and explicit consent
+  ---
+  duration_ms: 2.035681
+  type: 'test'
+  ...
+# Subtest: Build 12 links the current official DMRC geographical network map
+ok 41 - Build 12 links the current official DMRC geographical network map
+  ---
+  duration_ms: 0.987815
+  type: 'test'
+  ...
+# Subtest: Build 12 labels local station count separately from operator totals
+ok 42 - Build 12 labels local station count separately from operator totals
+  ---
+  duration_ms: 0.986504
+  type: 'test'
+  ...
+# Subtest: Build 12 PWA cache and footer versions match release
+ok 43 - Build 12 PWA cache and footer versions match release
+  ---
+  duration_ms: 1.799428
+  type: 'test'
+  ...
+# Subtest: Build 13 station directory does not truncate the full station inventory
+ok 44 - Build 13 station directory does not truncate the full station inventory
+  ---
+  duration_ms: 1.006013
+  type: 'test'
+  ...
+# Subtest: Build 13 station directory count supports Hindi and English
+ok 45 - Build 13 station directory count supports Hindi and English
+  ---
+  duration_ms: 0.728538
+  type: 'test'
+  ...
+# Subtest: Build 13 PWA cache and visible version match package release
+ok 46 - Build 13 PWA cache and visible version match package release
+  ---
+  duration_ms: 1.015437
+  type: 'test'
+  ...
+# Subtest: Build 14 links directly to the official DMRC fare calculator and fare tables
+ok 47 - Build 14 links directly to the official DMRC fare calculator and fare tables
+  ---
+  duration_ms: 1.550646
+  type: 'test'
+  ...
+# Subtest: Build 14 does not fabricate a DMRC total when verified route distance is absent
+ok 48 - Build 14 does not fabricate a DMRC total when verified route distance is absent
+  ---
+  duration_ms: 0.70319
+  type: 'test'
+  ...
+# Subtest: Build 14 keeps distance out of the visible route interface
+ok 49 - Build 14 keeps distance out of the visible route interface
+  ---
+  duration_ms: 1.18461
+  type: 'test'
+  ...
+# Subtest: Build 17 exposes verified official DMRC station and journey references
+ok 50 - Build 17 exposes verified official DMRC station and journey references
+  ---
+  duration_ms: 0.846965
+  type: 'test'
+  ...
+# Subtest: Build 17 records official source provenance and does not claim private Sarthi API access
+ok 51 - Build 17 records official source provenance and does not claim private Sarthi API access
+  ---
+  duration_ms: 0.579386
+  type: 'test'
+  ...
+# Subtest: Build 18 network map station labels are keyboard-accessible selectors
+ok 52 - Build 18 network map station labels are keyboard-accessible selectors
+  ---
+  duration_ms: 0.316513
+  type: 'test'
+  ...
+# Subtest: Build 18 release version and service worker cache are synchronized
+ok 53 - Build 18 release version and service worker cache are synchronized
+  ---
+  duration_ms: 0.213078
+  type: 'test'
+  ...
+# Subtest: Build 19 links the official Delhi Metro Sarthi app without embedding private endpoints
+ok 54 - Build 19 links the official Delhi Metro Sarthi app without embedding private endpoints
+  ---
+  duration_ms: 1.203147
+  type: 'test'
+  ...
+# Subtest: Build 19 release metadata and PWA cache are synchronized
+ok 55 - Build 19 release metadata and PWA cache are synchronized
+  ---
+  duration_ms: 1.00441
+  type: 'test'
+  ...
+# Subtest: Build 20 shares a route deep link and offers print without inventing journey data
+ok 56 - Build 20 shares a route deep link and offers print without inventing journey data
+  ---
+  duration_ms: 0.971921
+  type: 'test'
+  ...
+# Subtest: Final 1.5.0: package, footer and service-worker cache are synchronized
+ok 57 - Final 1.5.0: package, footer and service-worker cache are synchronized
+  ---
+  duration_ms: 1.743955
+  type: 'test'
+  ...
+# Subtest: Final release: official operator references are present and opened safely
+ok 58 - Final release: official operator references are present and opened safely
+  ---
+  duration_ms: 2.547596
+  type: 'test'
+  ...
+# Subtest: Final release: no third-party analytics or ad scripts are enabled by default
+ok 59 - Final release: no third-party analytics or ad scripts are enabled by default
+  ---
+  duration_ms: 0.770381
+  type: 'test'
+  ...
+# Subtest: Final 1.5.0: official operator station, fare and timetable links are available
+ok 60 - Final 1.5.0: official operator station, fare and timetable links are available
+  ---
+  duration_ms: 1.824645
+  type: 'test'
+  ...
+# Subtest: Final 1.5.0: user-facing data notice does not claim live data or complete DMRC reconciliation
+ok 61 - Final 1.5.0: user-facing data notice does not claim live data or complete DMRC reconciliation
+  ---
+  duration_ms: 0.591774
+  type: 'test'
+  ...
+# Subtest: Final 1.5.0 records the NMRC official-source length discrepancy without hiding it
+ok 62 - Final 1.5.0 records the NMRC official-source length discrepancy without hiding it
+  ---
+  duration_ms: 0.556541
+  type: 'test'
+  ...
+# Subtest: Final 1.5.0 deployment package includes static hosting security headers and handoff guide
+ok 63 - Final 1.5.0 deployment package includes static hosting security headers and handoff guide
+  ---
+  duration_ms: 0.826865
+  type: 'test'
+  ...
+# Subtest: Final 1.5.0 advertising preferences are visible and consent-gated
+ok 64 - Final 1.5.0 advertising preferences are visible and consent-gated
+  ---
+  duration_ms: 0.995387
+  type: 'test'
+  ...
+1..64
+# tests 64
+# suites 0
+# pass 64
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 139.51592
+
+> delhi-metro-navigator@1.5.0 audit:routes
+> node scripts/exhaustive-route-audit.js
+
+{
+  "stations": 275,
+  "lineSequences": 15,
+  "stationPairs": 75625,
+  "unreachablePairs": 0,
+  "nonAdjacentRailSegments": 0,
+  "directionErrors": 0,
+  "routePartErrors": 0
+}
+
+> delhi-metro-navigator@1.5.0 audit:coverage
+> node scripts/network-coverage-audit.js
+
+{
+  "localDataset": {
+    "uniqueCanonicalNames": 275,
+    "lineSequences": 15,
+    "stationOccurrences": 305,
+    "aliasCount": 97
+  },
+  "operators": {
+    "DMRC": {
+      "lineSequences": 13,
+      "stationOccurrences": 273,
+      "uniqueCanonicalNames": 244,
+      "lineIds": [
+        "red",
+        "yellow",
+        "blue-main",
+        "blue-vaishali",
+        "green-main",
+        "green-kirti",
+        "violet",
+        "pink",
+        "pink-north-extension",
+        "magenta",
+        "magenta-north-extension",
+        "grey",
+        "orange"
+      ]
+    },
+    "NMRC": {
+      "lineSequences": 1,
+      "stationOccurrences": 21,
+      "uniqueCanonicalNames": 21,
+      "lineIds": [
+        "aqua"
+      ]
+    },
+    "HMRTC": {
+      "lineSequences": 1,
+      "stationOccurrences": 11,
+      "uniqueCanonicalNames": 11,
+      "lineIds": [
+        "rapid"
+      ]
+    }
+  },
+  "reconciliation": {
+    "unknownAliasTargets": [],
+    "repeatedNamesAcrossOperators": [
+      {
+        "station": "Sikanderpur",
+        "operators": [
+          "DMRC",
+          "HMRTC"
+        ]
+      }
+    ],
+    "officialCountsAreOperatorCounts": true,
+    "localUniqueNamesAreNotClaimedAsOfficialCoverage": true,
+    "status": "PARTIAL_RECONCILIATION_REQUIRED"
+  }
+}
+
+> delhi-metro-navigator@1.5.0 audit:sources
+> node scripts/official-source-audit.js
+
+{
+  "build": "1.5.0",
+  "local": {
+    "uniqueStationNames": 275,
+    "lineSequences": 15,
+    "operators": {
+      "DMRC": {
+        "lineSequences": 13,
+        "stationOccurrences": 273,
+        "uniqueNames": 244
+      },
+      "NMRC": {
+        "lineSequences": 1,
+        "stationOccurrences": 21,
+        "uniqueNames": 21
+      },
+      "HMRTC": {
+        "lineSequences": 1,
+        "stationOccurrences": 11,
+        "uniqueNames": 11
+      }
+    }
+  },
+  "officialOperatorCounts": {
+    "DMRC": {
+      "lengthKm": 374.466,
+      "stations": 271
+    },
+    "NMRC": {
+      "lengthKm": 29.168,
+      "stations": 21
+    },
+    "HMRTC": {
+      "lengthKm": 12.854,
+      "stations": 11
+    }
+  },
+  "sourceCount": 11,
+  "limitations": 5
+}

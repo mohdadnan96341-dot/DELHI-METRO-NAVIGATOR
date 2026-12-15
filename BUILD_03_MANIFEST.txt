@@ -1,0 +1,12 @@
+DELHI METRO NAVIGATOR — BUILD 03 v0.3.0
+
+13 DMRC corridor/branch sequences
+273 line-station occurrences
+244 unique canonical stations
+63 Hindi/alternate spelling aliases
+25 calculated interchange nodes
+23 automated tests passing
+
+Includes: mobile-first PWA, route planner, station alias resolver, line-color and direction guidance, schematic line sequence map, offline cache, tests and audit documentation.
+
+Known limitations: Aqua Line and Rapid Metro excluded; no verified exact station distances, fare, time, gate, accessibility or live train data. Not yet certified for real-world travel.

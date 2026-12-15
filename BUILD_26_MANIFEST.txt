@@ -1,0 +1,12 @@
+Build: 26
+Version: 1.9.2
+Project: Delhi Metro Navigator
+Advertising UX: single fixed bottom responsive banner; provider-controlled AdSense Vignette instructions for eligible launch interstitials
+Regression: 95 PASS / 0 FAIL
+Route pairs: 75,625; graph errors: 0
+Security: 8/8 PASS
+Mobile HTTP smoke: 16/16 PASS
+Ad activation: disabled pending approved publisher/slot IDs and compliant consent configuration
+Deployment: Not deployed; HTTPS hosting and owner credentials required
+Android: Installable PWA, not a signed APK/AAB
+Data: DMRC station reconciliation remains partial; no live train feed

@@ -1,0 +1,24 @@
+Delhi Metro Navigator — Build 33 / Version 1.13.0
+Part 4: Production readiness and Android handoff hardening
+
+New:
+- `npm run audit:preflight` (21 deterministic deployment checks)
+- Build 33 regression tests
+- Updated version metadata and service-worker cache
+- Release notes and final audit report
+
+Verified:
+- Syntax checks PASS
+- Regression tests: 126 PASS / 0 FAIL
+- Production preflight: 21 PASS / 0 FAIL
+- Route, fare, coverage, source, station, network, security and mobile audits PASS
+- Mobile HTTP smoke: 16/16 PASS
+
+External owner dependencies still required for public release:
+- HTTPS domain and hosting account
+- Final Android package ID
+- Secure signing key / Play App Signing fingerprint
+- Digital Asset Links publication
+- Play Console ownership and declarations
+
+No hosting deployment, APK/AAB signing or Play Store submission is claimed.

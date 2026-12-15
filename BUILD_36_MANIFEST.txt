@@ -1,0 +1,19 @@
+Delhi Metro Navigator — Build 36 / 1.16.0
+Part 6: Production launch handoff
+
+Added:
+- GitHub Pages quality-gated deployment workflow
+- Cloudflare Pages config
+- Netlify/Cloudflare/GitHub Pages deployment guide
+- Production launch acceptance checklist
+- Android TWA manifest template (placeholders, not a build)
+- Version/cache metadata synchronized to 1.16.0
+
+Not done / owner-gated:
+- No hosting account access or live deployment
+- No purchased/assigned domain
+- No Android package ID selected
+- No signing key, APK/AAB or Digital Asset Links fingerprint
+- No Play Console submission
+
+The UI continues to omit journey distance and does not invent live status or duration.
