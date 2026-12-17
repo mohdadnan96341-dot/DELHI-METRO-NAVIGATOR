@@ -1,0 +1,10 @@
+Build: 42
+Version: 1.19.0
+Base: Build 41 / 1.18.0
+Features: Gates & Directions, First/Last Train operator links, Nearest Metro geolocation-to-Maps flow
+Regression: 152 PASS / 0 FAIL
+Accessibility: 11/11 PASS
+Offline: 10/10 PASS
+Security: 8/8 PASS
+Mobile smoke: 16/16 PASS
+Release engineering: 7/7 PASS

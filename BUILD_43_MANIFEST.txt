@@ -1,0 +1,34 @@
+DELHI METRO NAVIGATOR
+Build: 43
+Release: 1.20.0
+Base: Build 42 / 1.19.0
+Focus: Last Mile Connectivity
+
+Changes:
+- Dedicated Last Mile panel connected to the Explore dashboard card.
+- Canonical metro-station selection sourced from the existing 274-station directory.
+- Destination entry with a 180-character safety/UX limit.
+- Google Maps directions handoff for walking, public transit and driving.
+- Explicitly discloses that auto/e-rickshaw availability, fares and live estimates are not verified in-app.
+- Versioned service-worker cache and precache of the new module.
+- Focused tests for station validation, URL encoding, modes and release wiring.
+
+Validation:
+- Syntax checks: PASS
+- Regression/unit tests: 156 PASS, 0 FAIL
+- Exhaustive route graph: 75,076 pairs, 0 unreachable pairs, 0 non-adjacent segments, 0 direction errors
+- Route option audit: PASS (75,076 pairs)
+- Fare safety: 7/7 PASS
+- Network line inventory: PASS (DMRC 271 + NMRC 21 + HMRTC 11)
+- Coverage and station reconciliation: PASS
+- Security: 8/8 PASS
+- Mobile smoke: 16/16 PASS
+- Accessibility: 11/11 PASS
+- Offline integrity: 10/10 PASS
+- Release engineering: 7/7 PASS
+- Production preflight: 21/21 PASS
+
+Known limits:
+- Last-mile routes open in Google Maps; the app does not provide its own live routing engine.
+- Auto/e-rickshaw fare and availability are not integrated.
+- The complete one-command audit:release invocation exceeded the execution time limit; its component audits were run separately and passed.

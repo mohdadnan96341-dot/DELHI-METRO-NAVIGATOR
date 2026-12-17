@@ -1,0 +1,31 @@
+Project: DELHI METRO NAVIGATOR
+Build: 44
+Version: 1.22.0
+Milestone: Detailed multi-stop Trip Planner
+Base: Build 43 / 1.20.0
+
+Added:
+- Up to three optional mandatory intermediate metro stops.
+- Multi-segment routing using the existing route graph.
+- Validation for unknown, duplicate and invalid-count stops.
+- Per-segment fare presentation for multi-stop journeys.
+- Shareable deep links preserving repeated via parameters.
+- Mobile-responsive intermediate stop controls.
+- Trip planner audit script and regression coverage.
+
+Verified:
+- Regression tests: 161/161 PASS.
+- Syntax checks: PASS.
+- Route options: 75,076 station pairs; 0 unreachable; 0 invalid; 0 duplicate options.
+- Trip planner audit: 7/7 PASS.
+- Fare safety: 7/7 PASS.
+- Security: 8/8 PASS.
+- Mobile smoke: 16/16 PASS.
+- Accessibility: 11/11 PASS.
+- Offline integrity: 10/10 PASS.
+- Release engineering: 7/7 PASS.
+
+Limitations retained:
+- No fabricated journey time or distance.
+- DMRC fare total withheld when verified distance is missing.
+- No live train positions or live platform/gate feed.

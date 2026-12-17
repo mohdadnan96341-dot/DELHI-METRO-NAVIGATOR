@@ -1,0 +1,8 @@
+DELHI METRO NAVIGATOR — BUILD 45
+Base: Build 44 / 1.22.0
+Scope: DTC Bus Routes + DTC Bus Stops discovery
+New module: src/dtc.js
+New tests: tests/dtc.test.js
+Service worker cache: build45-dtc
+Validation: 163/163 tests PASS; syntax check PASS
+Known limitation: No verified DTC route/stop dataset included; app opens official-domain search / Maps and labels this limitation.
