@@ -1,0 +1,12 @@
+Delhi Metro Navigator — Build 22
+Version: 1.7.0
+Scope: Integrated network confidence, source-frame clarity, journey guidance and release hardening.
+Local dataset: 275 unique names; 305 line-sequence occurrences; 15 sequences; 97 aliases.
+Current DMRC public combined headline: 416 km / 303 stations including Aqua Line and Rapid Metro.
+GNCTD FY2026-27 planning split: DMRC 271 + NMRC 21 + HMRTC 11 = 303 (separate dated source frame).
+GMRL 28.5 km / 27-station proposed corridor excluded from operational routing.
+Regression: 78 PASS / 0 FAIL.
+Exhaustive route audit: 75,625 ordered pairs; 0 unreachable; 0 non-adjacent; 0 direction errors; 0 route-part errors.
+Network status audit: PASS_WITH_OPEN_DATA_RECONCILIATION (DMRC row-by-row inventory remains open).
+Security audit: 8/8 PASS.
+No fabricated live train status, journey duration, station distance or missing stations.

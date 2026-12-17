@@ -1,0 +1,9 @@
+Delhi Metro Navigator — Build 21
+Version: 1.6.0
+Scope: official station-count ledger, operator/local count distinction, reconciliation audit, source evidence and regression checks.
+Tests: 73 PASS / 0 FAIL.
+Route audit: 75,625 ordered pairs; 0 unreachable; 0 adjacency/direction/route-part errors.
+Station audit: 8/8 PASS_WITH_OPEN_RECONCILIATION.
+Official count: 303 operator-counted (DMRC 271 + NMRC 21 + HMRTC 11).
+Local data: 275 unique names, 305 occurrences, 15 line sequences, 97 aliases.
+Known open issue: DMRC station-by-station inventory is not fully reconciled; no unverified station records were inserted.

@@ -1,0 +1,11 @@
+Delhi Metro Navigator — Build 23
+Version: 1.8.0
+Scope: Focused station directory usability upgrade.
+- Filter the station directory by operator (DMRC / NMRC / HMRTC).
+- Filter by actual line names from the route dataset.
+- Search station names, line names and known aliases together with filters.
+- Open a station detail panel showing only verified local data: operator, lines and interchange status.
+- Keep gates, platforms and facilities explicitly marked unverified; no guessed station amenities.
+- Preserve route planner, fare safeguards, ad consent, PWA offline cache and no-distance display.
+
+Audit results: 85 regression tests pass; 75,625 ordered route pairs checked; 0 unreachable pairs; 8/8 security checks pass; 17/17 HTTP smoke resources return 200. DMRC row-by-row network reconciliation remains open.
