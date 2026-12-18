@@ -1,7 +1,7 @@
 {
   "name": "Delhi Metro Navigator",
   "short_name": "Metro Navigator",
-  "version": "1.64.0",
+  "version": "1.65.0",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
