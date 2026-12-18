@@ -1,11 +1,12 @@
 {
   "name": "Delhi Metro Navigator",
   "short_name": "Metro Navigator",
+  "version": "1.63.0",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f3f6fb",
-  "theme_color": "#10233f",
-  "description": "Delhi NCR metro station-to-station route planner, line map and interchange guidance",
+  "background_color": "#ffffff",
+  "theme_color": "#123b66",
+  "description": "Delhi NCR metro station search, station-to-station route planning and interchange guidance",
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -26,14 +27,13 @@
       "purpose": "any"
     }
   ],
-  "version": "1.16.0",
   "id": "./",
   "scope": "./",
   "display_override": [
     "standalone",
     "minimal-ui"
   ],
-  "orientation": "portrait-primary",
+  "orientation": "any",
   "categories": [
     "travel",
     "navigation",
