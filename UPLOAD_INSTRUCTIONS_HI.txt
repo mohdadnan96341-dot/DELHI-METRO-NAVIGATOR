@@ -1,8 +1,10 @@
-BUILD 95 अपलोड निर्देश
-1. ZIP को अपने कंप्यूटर पर Extract करें।
-2. GitHub Repository में पुरानी फाइलों का बैकअप लेकर पुरानी फाइलें हटाएँ।
-3. ZIP के अंदर की सभी फाइलें और फोल्डर सीधे Repository के मुख्य Root में अपलोड करें।
-4. src, data, icons और tests फोल्डर की संरचना न बदलें।
-5. ZIP फाइल को खुद GitHub पर अपलोड न करें।
-6. Commit changes करें और GitHub Pages deployment सफल होने दें।
-7. वेबसाइट खोलकर Build 95, स्टेशन सर्च और कई रूट जाँचें।
+BUILD 99 अपलोड निर्देश
+1. DELHI_METRO_NAVIGATOR_Build_99.zip को कंप्यूटर पर Extract करें।
+2. Extract किए हुए फोल्डर के अंदर जाएँ; index.html वहीं दिखाई देना चाहिए।
+3. GitHub Repository → Code → Add file → Upload files खोलें।
+4. ZIP के अंदर की सभी फाइलें और फोल्डर सीधे Repository के मुख्य Root में अपलोड करें; parent folder या ZIP को खुद अपलोड न करें।
+5. मौजूदा समान नाम वाली फाइलों को Build 99 वाली फाइलों से बदलें। src, data, icons और tests की folder structure न बदलें।
+6. Commit changes सीधे main branch में करें।
+7. Actions में Pages build and deployment सफल (हरा check) होने दें।
+8. वेबसाइट पर Ctrl + Shift + R करें। पहले भाषा EN/हिन्दी बदलें, फिर Rajiv Chowk और Kashmere Gate खोजकर route जाँचें।
+9. जब तक वास्तविक Chrome/मोबाइल पर यह जाँच पूरी न हो, Build 99 को live-ready न मानें।
